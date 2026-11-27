@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+# Per-session telemetry JSONL: study data is copied out deliberately, never committed.
+logs/

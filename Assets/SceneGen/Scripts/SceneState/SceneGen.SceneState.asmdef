@@ -1,0 +1,16 @@
+{
+    "name": "SceneGen.SceneState",
+    "rootNamespace": "",
+    "references": [
+        "SceneGen.Transport"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

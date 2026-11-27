@@ -1,0 +1,8 @@
+[mcp_servers.meta-xr-operator]
+command = 'C:\Users\joeld\meta-xr-operator\meta-xr-operator-mcp-proxy.exe'
+
+[mcp_servers.meta-xr-unity-runtime]
+url = "http://127.0.0.1:48736/mcpbridge/"
+
+[mcp_servers.meta-xr-unity-runtime.http_headers]
+Authorization = "Bearer 8be5246fe91e4ea2b4778303f8f075b3"

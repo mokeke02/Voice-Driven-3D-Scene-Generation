@@ -1,0 +1,91 @@
+[
+  {
+    "id": "clear_day",
+    "description": "clear blue sky, sunny daytime, casual bright weather",
+    "procedural": true
+  },
+  {
+    "id": "cloudy_morning",
+    "description": "cloudy overcast morning, gray sky, early light",
+    "procedural": true
+  },
+  {
+    "id": "hazy_sunglow",
+    "description": "sun glowing softly through clouds, hazy warm light",
+    "procedural": true
+  },
+  {
+    "id": "high_clouds",
+    "description": "flying high in the clouds, daytime cloudscape, above the clouds",
+    "procedural": true
+  },
+  {
+    "id": "fluffy_cloud_field",
+    "description": "sky full of fluffy white clouds, cloud field, puffy clouds",
+    "procedural": true
+  },
+  {
+    "id": "overcast_gray",
+    "description": "overcast gray sky, thin cirrus clouds, no sun, dull weather",
+    "procedural": true
+  },
+  {
+    "id": "puffy_clouds",
+    "description": "bright day with big puffy fluffy clouds, cheerful sky",
+    "procedural": true
+  },
+  {
+    "id": "cartoon_clouds",
+    "description": "cartoonish bright fluffy clouds, playful cloudy sky",
+    "procedural": true
+  },
+  {
+    "id": "blazing_sun",
+    "description": "giant blazing sun, intense bright sunlight, scorching sky",
+    "procedural": true
+  },
+  {
+    "id": "golden_sun",
+    "description": "huge glowing golden sun, warm bright sunset glow",
+    "procedural": true
+  },
+  {
+    "id": "cosmic_clouds",
+    "description": "cosmic nebula clouds, colorful space clouds, cool tones"
+  },
+  {
+    "id": "nebula_sky",
+    "description": "colorful nebula and stars, deep space sky, galaxy"
+  },
+  {
+    "id": "dark_storm",
+    "description": "dark stormy sky, thunderstorm, ominous storm clouds, rain",
+    "procedural": true
+  },
+  {
+    "id": "starry_night",
+    "description": "clear starry night sky, night time, stars, moonlight",
+    "procedural": true
+  },
+  {
+    "id": "fantasy_sky",
+    "description": "fantasy magical sky, otherworldly dreamlike colors, mystical"
+  },
+  {
+    "id": "earth_orbit",
+    "description": "view of planet earth from orbit, space, satellite view"
+  },
+  {
+    "id": "underwater",
+    "description": "underwater ocean scene, deep sea, submerged blue water"
+  },
+  {
+    "id": "alien_red_sky",
+    "description": "alien red sky, unearthly red planet, mars-like atmosphere"
+  },
+  {
+    "id": "soft_ambient",
+    "description": "soft even ambient light, neutral balanced sky, gentle glow",
+    "procedural": true
+  }
+]

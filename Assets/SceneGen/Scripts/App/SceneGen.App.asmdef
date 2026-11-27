@@ -1,0 +1,27 @@
+{
+    "name": "SceneGen.App",
+    "rootNamespace": "",
+    "references": [
+        "SceneGen.Transport",
+        "SceneGen.SceneState",
+        "SceneGen.Execution",
+        "SceneGen.Speech",
+        "SceneGen.Interaction",
+        "SceneGen.UI",
+        "Oculus.VR",
+        "Oculus.Interaction",
+        "Oculus.Interaction.OVR",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

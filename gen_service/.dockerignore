@@ -1,0 +1,7 @@
+*
+!app.py
+!trellis2_loader.py
+!Dockerfile
+!Dockerfile.trellis2
+!requirements-trellis1.txt
+!requirements-trellis2.txt

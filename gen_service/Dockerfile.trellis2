@@ -1,0 +1,25 @@
+FROM scenegen-trellis1-runtime
+ENV TRELLIS2_DIR=/opt/TRELLIS.2 PYTHONPATH=/opt/models/trellis:/opt/TRELLIS.2
+RUN git clone https://github.com/microsoft/TRELLIS.2.git /opt/TRELLIS.2 && \
+    cd /opt/TRELLIS.2 && git checkout 75fbf0183001ed9876c8dbb35de6b68552ee08bd && git submodule update --init --recursive
+COPY requirements-trellis2.txt /opt/requirements-trellis2.txt
+RUN pip install -r /opt/requirements-trellis2.txt
+WORKDIR /opt/TRELLIS.2
+# Build without setup.sh's runtime GPU detection; Docker builds have no GPU device.
+RUN git clone https://github.com/JeffreyXiang/CuMesh.git /opt/CuMesh && \
+    cd /opt/CuMesh && git checkout 12289e1062f0603f2f0d0771b02e1395d247f26f && git submodule update --init --recursive && \
+    pip install --no-build-isolation /opt/CuMesh
+RUN git clone https://github.com/JeffreyXiang/FlexGEMM.git /opt/FlexGEMM && \
+    cd /opt/FlexGEMM && git checkout 6dd94a859c26ee8246888502eada3dd8ad85532e && git submodule update --init --recursive && \
+    pip install --no-build-isolation /opt/FlexGEMM
+# Dependencies are installed above. O-Voxel's direct Git requirements otherwise
+# rebuild CuMesh and FlexGEMM a second time.
+RUN pip install --no-deps --no-build-isolation /opt/TRELLIS.2/o-voxel
+# FlexGEMM initialises Triton's GPU driver on import. Validate imports at runtime
+# with --gpus all; the Docker build can only check package discovery.
+RUN python -c "import importlib.util; assert all(importlib.util.find_spec(m) for m in ['cumesh', 'flex_gemm', 'o_voxel', 'nvdiffrast', 'trellis2'])"
+WORKDIR /service
+ENV PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+COPY app.py trellis2_loader.py prepare_models.py ./
+EXPOSE 8766
+CMD ["python", "-m", "uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8766"]

@@ -1,0 +1,6 @@
+# On top of the conda env the blueprint's setup_environment.ps1 creates
+# (torch cu128, diffusers, trellis). The blueprint serves Gradio, not HTTP,
+# so the web layer is not already there.
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pydantic>=2.7

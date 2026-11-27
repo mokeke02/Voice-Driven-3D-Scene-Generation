@@ -1,0 +1,10 @@
+case_id,start_world,selection,prompt,expected
+P01,base,none,"Add one pine tree directly in front of me.","One pine added in the forward half of the scene; original objects retained"
+P02,base,none,"Put two small rocks to my left.","Exactly two small rocks added on the left; original objects retained"
+P03,base,right boulder,"Move this rock behind me.","Only the selected right boulder moves to the rear half of the scene"
+P04,base,left boulder,"Make this half as large.","Only the selected left boulder changes to half its starting size"
+P05,base,none,"Remove the rock to my right.","Right boulder removed; pine and left boulder retained"
+P06,base,none,"Make it dusk and add a clear patch of ferns to my right.","Dusk lighting and one fern patch on the right; starting objects retained"
+P07,base,none,"Move the rock behind me.","Asks which of the two rocks to move and leaves both in place"
+P08,pine only,none,"There was a small mushroom to my left, and the light was fading at dusk.","A small mushroom on the left and dusk lighting; pine retained"
+P09,base,none,"What can I do with these objects?","Answers the help question and leaves scene state intact"

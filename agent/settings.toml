@@ -1,0 +1,29 @@
+# Uncomment a setting to override its default on this agent computer.
+# Keep API keys and tokens in .env.
+
+[planner]
+# provider = "openai"              # openai or codex
+# model = "gpt-5.4-mini"            # OpenAI default, Codex defaults to gpt-6.2-sol
+# effort = "low"                   # Codex only
+
+[transcription]
+# provider = "openai"
+# model = "gpt-4o-mini-transcribe"
+# language = "de"                  # Omit for automatic language detection
+
+[live_voice]
+# model = "gpt-live-1"
+# voice = "marin"
+# idle_minutes = 3
+
+[generation]
+# enabled = true
+
+[online_library]
+# enabled = true
+
+[skybox]
+# style_id = 67
+
+[lab]
+# image_source = "gpt-image-2.5-sunburst"   # setup_lab.py default, separate from Unity's selection

@@ -1,0 +1,21 @@
+# EOL normalization. Git LFS patterns are added with the asset packs (week 1, Maurice).
+* text=auto
+*.cs text
+*.py text
+*.md text
+*.json text
+*.asset text
+*.unity text
+*.prefab text
+*.mat text
+*.meta text
+*.shader text
+*.png binary
+*.jpg binary
+*.fbx binary
+*.glb binary
+*.wav binary
+
+# Linux shell scripts need LF so the shebang works.
+*.sh text eol=lf
+*.ipynb text eol=lf
